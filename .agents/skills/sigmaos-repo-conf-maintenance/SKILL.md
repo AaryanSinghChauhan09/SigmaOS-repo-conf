@@ -1,6 +1,6 @@
 ---
 name: sigmaos-repo-conf-maintenance
-description: Maintain SigmaOS-repo-conf (system): Maintain SigmaOS-repo-conf implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-repo-conf (system): Maintain SigmaOS-repo-conf implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-repo-conf Maintenance & Parity Skill
