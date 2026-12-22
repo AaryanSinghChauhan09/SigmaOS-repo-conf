@@ -6,7 +6,7 @@ Add SigmaOS repositories to pacman.conf
 
 SigmaOS-repo-conf is a SigmaOS component. 
 
-**Provides:** (none declared)
+**Provides:** `repo-conf`, `sigmaos-repo-conf`
 
 **Depends on:** (none)
 

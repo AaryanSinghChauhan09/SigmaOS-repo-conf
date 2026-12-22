@@ -3,5 +3,9 @@ description = "Add SigmaOS repositories to pacman.conf"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 
+[contract]
+provides = ["repo-conf", "sigmaos-repo-conf"]
+depends_on = []
+
 [maturity]
 status = "implemented"
