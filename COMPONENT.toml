@@ -1,3 +1,4 @@
+[component]
 name = "SigmaOS-repo-conf"
 description = "Add SigmaOS repositories to pacman.conf"
 version = "0.1.0"
