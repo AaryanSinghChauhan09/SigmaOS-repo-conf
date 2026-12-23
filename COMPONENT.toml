@@ -9,4 +9,4 @@ provides = ["repo-conf", "sigmaos-repo-conf"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
